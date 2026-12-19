@@ -1,0 +1,10 @@
+/* Saltline Post page shell: one full-window canvas, golden-hour backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #12303a; overflow: hidden; }
+body { font-family: "Trebuchet MS", Verdana, system-ui, sans-serif; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 0%, #2b6a72 0%, #173f4a 55%, #0d2831 100%); }
+#sky { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16));
+  display: block; background: #f7c873; box-shadow: 0 18px 60px rgba(0,0,0,.45); cursor: crosshair; }
+#fallback { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+  margin: 0; color: #ffe9c4; font-size: 13px; letter-spacing: .04em; opacity: .0; pointer-events: none; }
